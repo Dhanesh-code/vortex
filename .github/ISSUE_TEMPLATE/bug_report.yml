@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a crash, freeze, UI glitch, or incorrect search result in Vortex.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Type / click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Vortex Version
+      placeholder: e.g. v0.1.0-beta
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Windows Version / CPU / RAM
+      placeholder: e.g. Windows 11 24H2, Ryzen 7 7840U, 16 GB RAM
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or Scrubbed Diagnostics
+      description: Please remove any private file or folder names before pasting.
+    validations:
+      required: false

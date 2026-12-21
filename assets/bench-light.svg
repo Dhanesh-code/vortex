@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-label="Vortex vs Everything 1.5 Benchmark Chart">
+  <rect x="0.5" y="0.5" width="1199" height="415" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="40" y="46" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#0F172A">Lower is better — live C:\ (1.57M records)</text>
+  <g transform="translate(804, 31)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">
+    <rect x="0" y="2" width="14" height="12" rx="3" fill="#2563EB"/>
+    <text x="22" y="13.5" fill="#0F172A">Vortex (6t)</text>
+    <rect x="132" y="2" width="14" height="12" rx="3" fill="#94A3B8"/>
+    <text x="154" y="13.5" fill="#334155">Everything 1.5a (32t)</text>
+  </g>
+  <line x1="40" y1="68" x2="1160" y2="68" stroke="#DCE3ED" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(40, 88)">
+    <text x="0" y="20" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#0F172A">Cold index build</text>
+    <text x="0" y="42" font-family="'Cascadia Mono', Consolas, monospace" font-size="13.5" fill="#475569">1.57M records · live dir sizes</text>
+    <rect x="330" y="4" width="490" height="16" rx="3.5" fill="#F1F5F9"/>
+    <rect x="330" y="4" width="233" height="16" rx="3.5" fill="#2563EB"/>
+    <text x="575" y="17" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#1D4ED8" font-weight="600">912.7 ms</text>
+    <rect x="330" y="28" width="490" height="16" rx="3.5" fill="#94A3B8"/>
+    <text x="832" y="41" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#334155">1,920.8 ms</text>
+    <text x="1120" y="30" text-anchor="end" font-family="'Cascadia Mono', Consolas, monospace" font-size="16.5" font-weight="600" fill="#1D4ED8">2.1× faster</text>
+  </g>
+  <line x1="40" y1="152" x2="1160" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <g transform="translate(40, 168)">
+    <text x="0" y="20" font-family="'Cascadia Mono', Consolas, monospace" font-size="15.5" font-weight="600" fill="#0F172A">*.dll <tspan font-family="'Segoe UI', sans-serif" font-weight="400" fill="#475569">(Name sort)</tspan></text>
+    <text x="0" y="42" font-family="'Cascadia Mono', Consolas, monospace" font-size="13.5" fill="#475569">88,258 hits</text>
+    <rect x="330" y="4" width="490" height="16" rx="3.5" fill="#F1F5F9"/>
+    <rect x="330" y="4" width="68" height="16" rx="3.5" fill="#2563EB"/>
+    <text x="410" y="17" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#1D4ED8" font-weight="600">0.60 ms</text>
+    <rect x="330" y="28" width="490" height="16" rx="3.5" fill="#94A3B8"/>
+    <text x="832" y="41" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#334155">4.34 ms</text>
+    <text x="1120" y="30" text-anchor="end" font-family="'Cascadia Mono', Consolas, monospace" font-size="16.5" font-weight="600" fill="#1D4ED8">7.2× faster</text>
+  </g>
+  <line x1="40" y1="232" x2="1160" y2="232" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Row 3 -->
+  <g transform="translate(40, 248)">
+    <text x="0" y="20" font-family="'Cascadia Mono', Consolas, monospace" font-size="15.5" font-weight="600" fill="#0F172A">e <tspan font-family="'Segoe UI', sans-serif" font-weight="400" fill="#475569">(Name sort)</tspan></text>
+    <text x="0" y="42" font-family="'Cascadia Mono', Consolas, monospace" font-size="13.5" fill="#475569">1,025,878 hits</text>
+    <rect x="330" y="4" width="490" height="16" rx="3.5" fill="#F1F5F9"/>
+    <rect x="330" y="4" width="165" height="16" rx="3.5" fill="#2563EB"/>
+    <text x="507" y="17" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#1D4ED8" font-weight="600">3.73 ms</text>
+    <rect x="330" y="28" width="490" height="16" rx="3.5" fill="#94A3B8"/>
+    <text x="832" y="41" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#334155">11.06 ms</text>
+    <text x="1120" y="30" text-anchor="end" font-family="'Cascadia Mono', Consolas, monospace" font-size="16.5" font-weight="600" fill="#1D4ED8">3.0× faster</text>
+  </g>
+  <line x1="40" y1="312" x2="1160" y2="312" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Row 4 -->
+  <g transform="translate(40, 324)">
+    <text x="0" y="20" font-family="'Cascadia Mono', Consolas, monospace" font-size="14.5" font-weight="600" fill="#0F172A">^[^.]{20,40}\.[a-z]{2,4}$</text>
+    <text x="0" y="42" font-family="'Cascadia Mono', Consolas, monospace" font-size="13.5" fill="#475569">123,168 hits · regex</text>
+    <rect x="330" y="4" width="490" height="16" rx="3.5" fill="#F1F5F9"/>
+    <rect x="330" y="4" width="22" height="16" rx="3.5" fill="#2563EB"/>
+    <text x="364" y="17" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#1D4ED8" font-weight="600">2.49 ms</text>
+    <rect x="330" y="28" width="490" height="16" rx="3.5" fill="#94A3B8"/>
+    <text x="832" y="41" font-family="'Cascadia Mono', Consolas, monospace" font-size="14" fill="#334155">55.83 ms</text>
+    <text x="1120" y="30" text-anchor="end" font-family="'Cascadia Mono', Consolas, monospace" font-size="16.5" font-weight="600" fill="#1D4ED8">22.4× faster</text>
+  </g>
+
+  <text x="40" y="396" font-family="'Cascadia Mono', Consolas, monospace" font-size="13" fill="#475569">Windows 11 · i9-14900HX · NVMe SSD · Standby RAM purged · Working RAM: 142.4 MB vs 157.0 MB</text>
+</svg>
